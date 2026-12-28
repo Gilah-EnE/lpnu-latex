@@ -1,0 +1,33 @@
+% Приклад звіту на основі класу lpnureport.
+% Компіляція: latexmk -pdf example-report.tex  (або -xelatex / -lualatex)
+\documentclass{lpnureport}   % або [font=times]
+
+\worktitle{Назва роботи}
+\worknumber{1}
+\coursename{Назва дисципліни}
+\author{Прізвище І.\,Б.}
+\authorpos{студент групи АА-11}
+% \performedlabel{Виконала:}  % підпис для авторки
+\teacherpos{к.т.н., доц.}
+\teachername{Прізвище І.\,Б.}
+\faculty{ІАБВ}
+\department{тестування}
+\islab        % або \ispractical, \ishomework, \iscoursework
+% \lpnulogo{NULP_LOGO_UKR}  % файл логотипа (за замовчуванням)
+
+\begin{document}
+\maketitle
+
+\section*{Мета роботи}
+Текст «з лапками» та <<з лапками>>, формула $E=mc^2$.
+
+\workprogress
+\subsection{Постановка задачі}
+Текст.
+
+\begin{lstlisting}[language=Python,basicstyle=\ttfamily\small]
+# Коментар українською мовою
+print("Привіт, світ!")
+\end{lstlisting}
+
+\end{document}

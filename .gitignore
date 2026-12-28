@@ -333,3 +333,35 @@ auto/*
 # option is specified. Footnotes are the stored in a file with suffix Notes.bib.
 # Uncomment the next line to have this generated file ignored.
 #*Notes.bib
+
+# ------------------------------------------------------------------
+# Матеріали, що є власністю НУ «Львівська політехніка» (знаки для
+# товарів і послуг, брендбук, корпоративний шрифт, шаблони). Їх не
+# можна поширювати в цьому репозиторії; кожен користувач завантажує їх
+# сам з https://staff.lpnu.ua/systema-vizualnoyi-identyfikatsiyi
+# ------------------------------------------------------------------
+# Логотипи (у будь-якому форматі) та архів з ними
+NULP_LOGO*
+nulp_logo*
+*NULP*LOGO*
+*LPNU*LOGO*
+*lpnu*logo*
+logo.zip
+# Брендбук «Система візуальної ідентифікації»
+lpnu_styleguide*.pdf
+*styleguide*.pdf
+# Корпоративний шрифт Helios UC та архів з ним
+heliosuc.rar
+*[Hh]elios*
+*HELIOS*
+# Шаблон презентації в корпоративному стилі
+Шаблон презентації*
+*.pptx
+*.potx
+*.ppt
+# Інші архіви, завантажені з сайту університету
+*.rar
+# Комерційні шрифти, які не можна поширювати (Times New Roman тощо)
+times*.ttf
+Times*.ttf
+TIMES*.TTF

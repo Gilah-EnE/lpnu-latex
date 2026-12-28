@@ -1,0 +1,46 @@
+% Приклад методичних вказівок на основі класу lpnuguide.
+% Компіляція: latexmk -pdf example-lab.tex  (або -xelatex / -lualatex)
+\documentclass{lpnuguide}
+
+\departmentname{Тестування}
+\protocolnum{1}
+\protocoldate{66.66.6666}
+
+\labworktitle{Назва лабораторної роботи}
+\labnumber{1}
+\coursename{Назва дисципліни}
+\specialtycode{666}
+\specialtyname{Тестування}
+
+% Коротке ім'я --- для бібліографічного опису,
+% детальний рядок --- для звороту титульної сторінки
+\author{І.\,Б. Прізвище}
+\authordetail{І.\,Б. Прізвище, к.т.н., доцент}
+
+\issuer{І.\,Б. Прізвище}
+\issuerdetail{І.\,Б. Прізвище, д.т.н., професор}
+
+\reviewer{І.\,Б. Прізвище}
+\reviewerdetail{І.\,Б. Прізвище, д.т.н., професор}
+
+\editor{І.\,Б. Прізвище}
+\typist{І.\,Б. Прізвище}
+
+\begin{document}
+\maketitle
+
+\section*{Мета роботи}
+Текст методичних вказівок.
+
+\workprogress
+\subsection{Підготовка середовища}
+Текст.
+\subsection{Виконання завдання}
+\subsubsection{Перший крок}
+Текст.
+
+\section*{Висновки}
+Текст.
+
+\makeendpage
+\end{document}
