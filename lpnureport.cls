@@ -111,7 +111,7 @@
       \ifx\@worktype\@empty\else\textbf{\@worktype}\par\fi
       \vspace{\baselineskip}
       З курсу: «\@coursename»\par
-      На тему: \emph{«\@worktitle»}\par
+      \ifx\@worktitle\@empty\else{На тему: \emph{«\@worktitle»}\par}\fi
       \ifx\@variant\@empty\else\textbf{Варіант: \@variant}\par\fi
     \end{center}
     \vfill
