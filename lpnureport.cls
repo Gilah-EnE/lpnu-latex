@@ -39,6 +39,7 @@
 % ------------------------------------------------------------------
 \newcommand*{\@worktitle}{}
 \newcommand*{\@worknumber}{}
+\newcommand*{\@variant}{}
 \newcommand*{\@coursename}{}
 \newcommand*{\@authorpos}{}
 \newcommand*{\@department}{}
@@ -52,6 +53,7 @@
 
 \newcommand{\worktitle}[1]{\renewcommand{\@worktitle}{#1}}
 \newcommand{\worknumber}[1]{\renewcommand{\@worknumber}{#1}}
+\newcommand{\variant}[1]{\renewcommand{\@variant}{#1}}
 \newcommand{\coursename}[1]{\renewcommand{\@coursename}{#1}}
 \newcommand{\authorpos}[1]{\renewcommand{\@authorpos}{#1}}
 \newcommand{\department}[1]{\renewcommand{\@department}{#1}}
@@ -110,6 +112,7 @@
       \vspace{\baselineskip}
       З курсу: «\@coursename»\par
       На тему: \emph{«\@worktitle»}\par
+      \@ifundefined{@variant}{}{\textbf{Варіант: \@variant}\par}
     \end{center}
     \vfill
     \begin{flushright}
