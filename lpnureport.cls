@@ -112,7 +112,7 @@
       \vspace{\baselineskip}
       З курсу: «\@coursename»\par
       На тему: \emph{«\@worktitle»}\par
-      \@ifundefined{@variant}{}{\textbf{Варіант: \@variant}\par}
+      \ifx\@variant\@empty\else\textbf{Варіант: \@variant}\par\fi
     \end{center}
     \vfill
     \begin{flushright}
